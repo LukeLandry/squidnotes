@@ -32,8 +32,8 @@ public final class NoteBlockFeatureClient {
 
 			Minecraft client = Minecraft.getInstance();
 
-			if (client.screen == null) {
-				client.setScreen(new NoteBlockKeyboardScreen(
+			if (client.gui.screen() == null) {
+				client.gui.setScreen(new NoteBlockKeyboardScreen(
 					hitResult.getBlockPos().immutable(),
 					state.getValue(NoteBlock.NOTE),
 					state.getValue(NoteBlock.INSTRUMENT)

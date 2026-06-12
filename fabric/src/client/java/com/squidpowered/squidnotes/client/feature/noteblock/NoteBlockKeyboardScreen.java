@@ -147,7 +147,7 @@ public class NoteBlockKeyboardScreen extends Screen {
 
 	private void closeScreen() {
 		if (this.minecraft != null) {
-			this.minecraft.setScreen(null);
+			this.minecraft.gui.setScreen(null);
 		}
 	}
 
